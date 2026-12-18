@@ -58,6 +58,4 @@
 
 Если музыка играет, но текущий трек не отображается в Discord, попробуйте указать в настройках IPv4-адаптера Windows DNS **`1.1.1.1`** и **`1.0.0.1`**, перезапустите Spotify и Discord и включите интеграцию в **Настройки пользователя → Интеграции → Spotify**.
 
----
 
-Форк проекта [inihan36-tech/spotify-ip-search](https://github.com/inihan36-tech/spotify-ip-search).
